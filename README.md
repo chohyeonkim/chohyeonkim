@@ -32,4 +32,4 @@ An aspiring **Backend / Cloud / Distributed Systems Engineer** based in Greater 
 <!-- 아래 링크들의 'username' 자리에 본인의 진짜 깃허브 아이디를 적어주세요! -->
 | My GitHub Stats | Most Used Languages |
 | :-: | :-: |
-| <img src="https://github-readme-stats.vercel.app/api?username=chohyeonkim&show_icons=true&theme=radical" height="150" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chohyeonkim&hide=jupyter-notebook,Jupyter%20Notebook&layout=compact&theme=radical&cache=123" height="150" /> |
+| <img src="https://github-readme-stats.vercel.app/api?username=chohyeonkim&show_icons=true&theme=radical" height="150" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chohyeonkim&hide=jupyter-notebook,Jupyter%20Notebook,shaderlab&layout=compact&theme=radical&cache=123" height="150" /> |
