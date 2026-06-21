@@ -3,7 +3,7 @@ An aspiring **Backend / Cloud / Distributed Systems Engineer** based in Greater 
 
 * 🎓 **CS @ UBC**: Currently a final-year Computer Science student (graduating 2026), with a previous background in Materials Engineering.
 * 🛠️ **Tech Focus**: Passionate about architecting scalable backend systems, networking, cloud infrastructure, and infrastructure automation.
-* 🚀 **Current Dive**: Leveraging Python as my primary language while expanding into Go (Golang) to master high-performance distributed systems and concurrency.
+* 🚀 **Current Dive**: Leveraging **Python and Java** as my primary languages while expanding into **Go (Golang)** to master high-performance distributed systems and concurrency.
 
 ---
 
